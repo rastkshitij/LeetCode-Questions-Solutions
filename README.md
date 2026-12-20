@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0692-top-k-frequent-words) |
 | [0973-k-closest-points-to-origin](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/1046-last-stone-weight) |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1357-apply-discount-every-n-orders](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0013-roman-to-integer) |
 | [0347-top-k-frequent-elements](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0692-top-k-frequent-words](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0692-top-k-frequent-words) |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1357-apply-discount-every-n-orders](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/2301-match-substring-after-replacement) |
@@ -247,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Union-Find
