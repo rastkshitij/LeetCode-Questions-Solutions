@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0692-top-k-frequent-words) |
 | [0973-k-closest-points-to-origin](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Heap (Priority Queue)
 |  |
@@ -88,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0692-top-k-frequent-words](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0692-top-k-frequent-words) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Quickselect
 |  |
 | ------- |
@@ -108,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Trie
@@ -251,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Union-Find
