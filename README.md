@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0013-roman-to-integer) |
+| [0319-bulb-switcher](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1201-ugly-number-iii](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/1201-ugly-number-iii) |
@@ -338,4 +339,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
