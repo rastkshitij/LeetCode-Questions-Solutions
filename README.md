@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0013-roman-to-integer) |
 | [0319-bulb-switcher](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0672-bulb-switcher-ii](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1201-ugly-number-iii](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/1201-ugly-number-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0211-design-add-and-search-words-data-structure](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0672-bulb-switcher-ii](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0733-flood-fill) |
 | [0797-all-paths-from-source-to-target](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0841-keys-and-rooms) |
@@ -308,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0733-flood-fill) |
 | [0797-all-paths-from-source-to-target](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0841-keys-and-rooms) |
@@ -343,4 +346,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
