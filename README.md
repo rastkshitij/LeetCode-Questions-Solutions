@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0013-roman-to-integer) |
+| [0133-clone-graph](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0133-clone-graph) |
 | [0347-top-k-frequent-elements](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0692-top-k-frequent-words](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0692-top-k-frequent-words) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0133-clone-graph) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0672-bulb-switcher-ii](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0733-flood-fill) |
@@ -274,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0133-clone-graph) |
 | [0797-all-paths-from-source-to-target](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0841-keys-and-rooms) |
 | [2076-process-restricted-friend-requests](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/2076-process-restricted-friend-requests) |
@@ -310,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0133-clone-graph) |
 | [0672-bulb-switcher-ii](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0733-flood-fill) |
 | [0797-all-paths-from-source-to-target](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0797-all-paths-from-source-to-target) |
