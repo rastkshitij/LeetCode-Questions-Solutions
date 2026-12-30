@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0027-remove-element) |
+| [0066-plus-one](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0066-plus-one) |
 | [0215-kth-largest-element-in-an-array](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0013-roman-to-integer) |
+| [0066-plus-one](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0066-plus-one) |
 | [0319-bulb-switcher](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0672-bulb-switcher-ii](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0672-bulb-switcher-ii) |
