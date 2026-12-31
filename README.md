@@ -297,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0547-number-of-provinces) |
 | [0797-all-paths-from-source-to-target](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/0841-keys-and-rooms) |
+| [1791-find-center-of-star-graph](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rastkshitij/LeetCode-Questions-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 ## Design
